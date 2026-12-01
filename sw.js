@@ -1,6 +1,6 @@
-/* Coach Board: everything is stored on the device so the app opens without internet.
+/* Court IQ: everything is stored on the device so the app opens without internet.
    To publish a new version of the app, change VERSION below (any new text) and upload the files again. */
-const VERSION = "coach-board-v5";
+const VERSION = "coach-board-v7";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {

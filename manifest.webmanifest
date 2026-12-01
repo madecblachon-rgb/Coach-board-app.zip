@@ -1,14 +1,14 @@
 {
- "name": "Coach Board",
- "short_name": "Coach Board",
+ "name": "Court IQ",
+ "short_name": "Court IQ",
  "description": "Saisie des stats de basket pour les coachs",
  "lang": "fr",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "landscape",
- "background_color": "#eee5d6",
- "theme_color": "#3b2417",
+ "background_color": "#000000",
+ "theme_color": "#000000",
  "icons": [
   {
    "src": "icon-192.png",
